@@ -2,6 +2,5 @@
 soep: pompoensoep
 hoofdgerecht: stoofvlees
 dessert: tiramisu
-drank:water
+drank:Fanta
 prijs: 12euro
-
