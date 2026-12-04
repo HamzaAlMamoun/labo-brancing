@@ -1,5 +1,5 @@
 #Menu
-soep: tomatensoep
+soep: pompoensoep
 hoofdgerecht: stoofvlees
 dessert: tiramisu
 drank:water
